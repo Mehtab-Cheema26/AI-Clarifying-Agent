@@ -81,8 +81,8 @@ Separately, section 3.4 of the paper reports a **500-query pipeline evaluation**
 
 ## Research and presentation
 
-- **[Building an Emphatic AI Coach & Agent - paper (PDF)](View%20of%20Building%20an%20Emphatic%20AI%20Coach%20%26%20Agent.pdf)** — Dev Vora, Dev Shah, Tanish Roy, Mehtab Cheema, and Saadullah Shahzad.
-- **[Project presentation post](https://www.linkedin.com/posts/cheemamehtab_this-week-i-got-to-present-in-front-of-hundreds-activity-7311956497075171329-YQHp)** — AI Tinkerers presentation, March 2025.
+- **[Building an Emphatic AI Coach & Agent - paper (PDF)](View%20of%20Building%20an%20Emphatic%20AI%20Coach%20%26%20Agent.pdf)** by Dev Vora, Dev Shah, Tanish Roy, Mehtab Cheema, and Saadullah Shahzad.
+- **[Project presentation post](https://www.linkedin.com/posts/cheemamehtab_this-week-i-got-to-present-in-front-of-hundreds-activity-7311956497075171329-YQHp)** (AI Tinkerers presentation, March 2025).
 
 ## Scope and limitations
 
